@@ -18,3 +18,6 @@
 
 3. Save
 4. Try to import a deck with audio
+
+
+### !!! It looks like each time when you update to the latest add-on version it can reset a config. You just need to set your key again. !!!
