@@ -20,4 +20,6 @@
 4. Try to import a deck with audio
 
 
-### !!! It looks like each time when you update to the latest add-on version it can reset a config. You just need to set your key again. !!!
+p.s. It doesn't mean that the proxy will always be able to bypass Cloudflate, so it's possible that you still will need to check a `Skip errors` checkbox.
+
+### !!! Each time you update to the latest add-on version, it can reset a config. You just need to set your key again. !!!
