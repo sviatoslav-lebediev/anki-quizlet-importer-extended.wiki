@@ -2,7 +2,7 @@
 
 * Audio fix discussion https://github.com/sviatoslav-lebediev/anki-quizlet-importer-extended/discussions/156
 
-### Steps that you need to take to enroll in beta testing
+### Steps that you need to take
 
 1. Send an email to moro.programmer@gmail.com and ask for a key (please add [key request] to the title)
 2. When you receive a key add it to the add-on config. Open `Tools/Add-ons` and add a config object
