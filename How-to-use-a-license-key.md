@@ -1,4 +1,4 @@
-## Audio download requires a license key (it's free until this feature is in beta)
+## Audio download requires a license key (it's free)
 
 * Audio fix discussion https://github.com/sviatoslav-lebediev/anki-quizlet-importer-extended/discussions/156
 
